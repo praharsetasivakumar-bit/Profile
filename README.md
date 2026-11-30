@@ -15,8 +15,7 @@ About me
 ## What I’m learning
 
 - Python programming fundamentals
-- Data handling and visualization: [add tools after trying them]
-- Machine-learning concepts: [add topics as you learn them]
+
 
 ## How I learn
 
